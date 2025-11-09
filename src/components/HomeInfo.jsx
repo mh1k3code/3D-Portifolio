@@ -16,14 +16,14 @@ const renderContent = {
     1:(
         <h1 className="sm:text-xl sm:leading-snug text-center
         neo-brutalism-blue py-4 px-8 text-black mx-5">
-            Hi ,I AM <span className="font-semibold">Kudzi</span> 
+            Hi ,I AM <span className="font-semibold">Kudzai</span> 👋
             <br/>
             A Software Engineer from Zimbabwe
         </h1>
     ),
     2:(
         <InfoBox 
-        text="Worked with many companies and picked up many skills 
+        text="Worked on a few personal projects  
         along the way"
         link="/about"
         btnText="Learn more ......."/>

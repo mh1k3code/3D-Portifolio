@@ -11,7 +11,7 @@ const About = () => {
           font-semibold drop-shadow">Kudzai</span>
           <div className="mt-5 flex flex-col gap-3 
           text-slate-500">
-            <p>Software Engineer based in Zimbabwe ,React Developer in making  </p>
+            <p>Software Engineer based in Zimbabwe ,Aspiring Fullstack Developer</p>
           </div>
           <div className="py-10 flex flex-col "> 
               <h3 className="subhead-text">My Skills</h3>

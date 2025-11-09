@@ -56,6 +56,14 @@ const Projects = () => {
 
             </div>
             <hr className="border-slate-200"/>
+           <h1 className="head-text">Events</h1>
+         <span className="blue_gradient_text
+          font-semibold drop-shadow">
+            DevFest 2025 : Building Safe , Secure and Scalable Solutions with AI and Cloud
+            (25/10/2025)</span>
+          <div className="mt-5 flex flex-col gap-3 > 
+          text-slate-500">
+            </div>
             <CTA/>
             </section> 
   )
