@@ -49,7 +49,7 @@ const Contact = () => {
         }, [3000])
 
        
-
+        setForm({name : '' , email: '' , message: ''});
     }).catch((error)=>{
       setIsLoading(false);
       setCurrentAnimation('idle')

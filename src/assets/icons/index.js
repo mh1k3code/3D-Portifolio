@@ -26,6 +26,12 @@ import arrow from './arrow.svg'
 import contact from './contact.svg'
 import soundon from './soundon.png'
 import soundoff from './soundoff.png'
+import mysql from './mysql.svg'
+import postman from './postman.svg'
+import java from './java.svg'
+import android from './android.svg'
+import linux from './linux.svg'
+import gpt3 from './gpt3.png'
 
 export {
     css,
@@ -41,6 +47,7 @@ export {
     nodejs,
     react,
     redux,
+    gpt3,
     sass,
     tailwindcss,
     typescript,
@@ -55,5 +62,10 @@ export {
     arrow,
     contact,
     soundon,
-    soundoff
+    soundoff, 
+    mysql ,
+    postman ,
+    java ,
+    android,
+    linux
 }
