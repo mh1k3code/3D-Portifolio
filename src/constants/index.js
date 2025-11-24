@@ -243,7 +243,7 @@ export const projects = [
         theme: 'btn-back-green',
         name: 'Macbook Website',
         description: 'Created a React frontend system to mimic the one for Macbook Apple ,.',
-        link: 'https://macbook-landing-iefgsc231-kudzai-mhikes-projects.vercel.app/',
+        link: 'https://macbook-landing-teal.vercel.app/',
     },
     {
         iconUrl: gpt3,
