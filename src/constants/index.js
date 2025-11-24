@@ -24,6 +24,7 @@ import {
     redux,
     sass,
     snapgram,
+    springboot,
     summiz,
     tailwindcss,
     threads,
@@ -123,7 +124,12 @@ export const skills = [
         name: "Sass",
         type: "Frontend",
     },
-      {
+     {
+        imageUrl: springboot,
+        name: "Springboot",
+        type: "Java Framework",
+    },
+    {
         imageUrl: postman,
         name: "Postman",
         type: "API",
@@ -232,6 +238,13 @@ export const socialLinks = [
 ];
 
 export const projects = [
+     {
+        iconUrl: threads,
+        theme: 'btn-back-green',
+        name: 'Macbook Website',
+        description: 'Created a React frontend system to mimic the one for Macbook Apple ,.',
+        link: 'https://macbook-landing-iefgsc231-kudzai-mhikes-projects.vercel.app/',
+    },
     {
         iconUrl: gpt3,
         theme: 'btn-back-red',
@@ -250,7 +263,7 @@ export const projects = [
         iconUrl: car,
         theme: 'btn-back-blue',
         name: 'Employeemanager',
-        description: 'A backend build using Java .',
+        description: 'A backend build using Java (Spring boot) .',
         link: 'https://github.com/mh1k3code/Employeemanager',
     },
     {
