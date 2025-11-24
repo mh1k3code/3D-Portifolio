@@ -32,6 +32,7 @@ import java from './java.svg'
 import android from './android.svg'
 import linux from './linux.svg'
 import gpt3 from './gpt3.png'
+import springboot from './springboot.png'
 
 export {
     css,
@@ -63,6 +64,7 @@ export {
     contact,
     soundon,
     soundoff, 
+    springboot,
     mysql ,
     postman ,
     java ,
